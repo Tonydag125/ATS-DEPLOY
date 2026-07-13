@@ -1,0 +1,8 @@
+{
+  "Company": "Zehren & Associates",
+  "DeploymentRoot": "\\\\vailsrv04\\CAD Admin\\Deployment",
+  "PrepRoot": "Install\\01PrepPC",
+  "UserRoot": "Install\\02CreateUser",
+  "InstallRoot": "Install\\03InstallACD-A",
+  "PostRoot": "Install\\04PostInstall"
+}
